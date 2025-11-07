@@ -1,0 +1,47 @@
+/* Minimal, readable typography */
+:root {
+  --bg: #0b0d10;
+  --panel: #121417;
+  --text: #e8edf2;
+  --muted: #a9b2bc;
+  --accent: #71d08c;
+  --border: #222831;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  padding: 0;
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.6;
+}
+
+main {
+  padding-top: 72px; /* account for fixed header in future */
+}
+
+.container {
+  max-width: 1248px;
+  margin: 0 auto;
+  padding: 48px 96px;
+}
+
+h1 { font-size: 32px; margin: 0 0 24px; }
+
+h2 {
+  margin-top: 48px;
+  margin-bottom: 12px;
+  font-size: 22px;
+  color: var(--accent);
+}
+
+h3 { font-size: 18px; color: var(--text); }
+
+ul, ol { margin: 0 0 8px 20px; }
+
+section { border-top: 1px solid var(--border); padding-top: 28px; }
+
+article p { color: var(--muted); }
+
+strong { color: #d7f2df; }
